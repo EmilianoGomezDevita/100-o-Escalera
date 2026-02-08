@@ -10,7 +10,7 @@
 
 using namespace std;
 
-void jugar(string nombre[], int puntos[]) {
+void jugar2p(string nombre[], int puntos[]) {
     int ronda = 1;
     int dados[6];
     int r, j;
@@ -45,7 +45,7 @@ void jugar(string nombre[], int puntos[]) {
                 ///verifica si es escalera
                 if (esEscalera(dados)) {
                     cout<<"ESCALERA ¡HAS GANADO LA PARTIDA!"<<nombre[j]<<endl;
-                    juegoTerminado = true; //
+                    juegoTerminado = true;
                     break; // Sale del bucle de lanzamientos
                 }
 
@@ -88,7 +88,7 @@ void jugar(string nombre[], int puntos[]) {
                 system("pause"); // Pausa después de cada lanzamiento
 
             } // Fin del bucle de lanzamientos
-            system("cls");
+            //system("cls");
             if (juegoTerminado) { // Si ganó por escalera en el último lanzamiento, salir del bucle de jugador
                 break;
             }
@@ -211,7 +211,7 @@ void jugar1p(std::string nombre, int& puntos) {
             system("pause");
 
         } // Fin del for de ronda
-        system("cls");
+
         cout<<"Puntaje acumulado: "<<puntos<<endl;
         if (juegoTerminado==true) { // Si ganó por escalera en el último lanzamiento, salir del bucle de jugador
                 break;

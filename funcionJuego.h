@@ -2,7 +2,7 @@
 #define FUNCIONJUEGO_H_INCLUDED
 #include<string>
 ///dos jugadores
-void jugar(std::string nombre[], int puntos[]);
+void jugar2p(std::string nombre[], int puntos[]);
 ///un jugador
 void jugar1p(std::string nombre, int& puntos);
 

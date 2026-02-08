@@ -9,7 +9,7 @@ void pantallaEntreRondas2p(string nombres[], int puntos[], int rondaActual, int 
     system("cls");
     cout<<"--------------------------------------------------"<<endl;
     cout<<"RONDA "<<rondaActual<<endl;
-    cout<<"PRÓXIMA RONDA: "<<(rondaActual + 1)<<endl;
+    cout<<"PROXIMA RONDA: "<<(rondaActual + 1)<<endl;
     cout<<"PUNTAJE "<<nombres[0]<<": "<<puntos[0]<<" PUNTOS"<<endl;
     cout<<"PUNTAJE "<<nombres[1]<<": "<<puntos[1]<<" PUNTOS"<<endl;
     cout<<"PRESIONAR UNA TECLA PARA CONTINUAR..."<<endl;

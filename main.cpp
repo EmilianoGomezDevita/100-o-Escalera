@@ -11,6 +11,7 @@ using namespace std;
 #include "funcionesCreadas.h"
 #include "funcionesCombinaciones.h"
 #include "pantallaEntreRondas.h"
+#include "funcionSimulacion.h"
 
 int main()
 {
@@ -34,7 +35,7 @@ int main()
         cout<<"*** 2. Jugar 1 jugador ***"<<endl;
         cout<<"*** 3. Ver puntaje maximo (2 jugadores) ***"<<endl;
         cout<<"*** 4. Ver puntaje maximo (1 jugador) ***"<<endl;
-        //cout<<"*** 5. Juego simulado ***"<<endl;
+        cout<<"*** 5. Juego simulado ***"<<endl;
         cout<<"*** 0. Salir del programa ***"<<endl;
         cout<<"-------------------------"<<endl;
         cout<<"Seleccionar una opcion: ";
@@ -47,7 +48,7 @@ int main()
                 cout<<"--- JUEGO NUEVO (2 JUGADORES) ---"<<endl;
                 puntos[0] = 0;
                 puntos[1] = 0;
-                jugar(nombres, puntos);
+                jugar2p(nombres, puntos);
 
                 if (puntos[0] > max_puntos_2P) {
                     max_puntos_2P = puntos[0];
@@ -86,8 +87,18 @@ int main()
                 cout<<"Puntaje: "<<max_puntos_1P<<endl;
                 system("pause");
                 break;
-            //case 5:
-                //cout<<"Preparando juego simulado"<<endl;
+
+            case 5:
+                cout<<"Juego simulado"<<endl;
+                puntos1P = 0;
+                simulacion1p(nombre1P, puntos1P);
+
+                if (puntos1P > max_puntos_1P) {
+                    max_puntos_1P = puntos1P;
+                    nombre_max_1P = nombre1P;
+                }
+                system("pause");
+                break;
             case 0:
                 cout<<"Gracias por jugar"<<endl;
                 return 0;
